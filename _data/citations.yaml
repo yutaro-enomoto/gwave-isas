@@ -5841,8 +5841,8 @@
   link: https://doi.org/hcmqs5
   orcid: 0000-0001-6426-7079
   yutaro-enomoto: true
-  plugin: orcid.py
-  file: orcid.yaml
+  plugin: sources.py
+  file: sources-izumi.yaml
 - id: doi:10.1088/1742-6596/1857/1/012002
   title: Radiative Cooling of the Thermally Isolated System in KAGRA Gravitational
     Wave Telescope
@@ -9332,3 +9332,1214 @@
   shoki-iwaguchi: true
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.1103/b5p9-y6lv
+  title: Clock-noise cancellation in heterodyne links between optical cavities for
+    spaceborne gravitational-wave telescopes
+  authors:
+  - Yutaro Enomoto
+  - Subaru Shibai
+  - Kiwamu Izumi
+  publisher: Physical Review Applied
+  date: '2026-12-09'
+  link: https://doi.org/hcxpfv
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1364/josaa.595912
+  title: 'Range emulator: a compact paraxial optical system to emulate long-distance
+    monochromatic laser propagation'
+  authors:
+  - Subaru Shibai
+  - Kiwamu Izumi
+  publisher: Journal of the Optical Society of America A
+  date: '2026-11-23'
+  link: https://doi.org/hcxpfw
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.48550/arXiv.2611.14788
+  title: Accurate calibration method of the Back-linked Fabry Perot interferometer
+    using null channel for space-based gravitational wave antenna
+  authors:
+  - Yusuke Okuma
+  - Shoki Iwaguchi
+  - Ryosuke Sugimoto
+  - Yutaro Enomoto
+  - Kiwamu Izumi
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcxpgx
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1117/12.3102686
+  title: Telescope of lossless intersatellite laser ranging for the SILVIA formation
+    flying mission
+  authors:
+  - Takumi Hagiwara
+  - Taku Nakayama
+  - Subaru Shibai
+  - Shoki Iwaguchi
+  - Yutaro Enomoto
+  - Kiwamu Izumi
+  publisher: 'Space Telescopes and Instrumentation 2026: Optical, Infrared, and Millimeter
+    Wave'
+  date: '2026-08-21'
+  link: https://doi.org/hcxpf9
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1088/1361-6382/ae1b61
+  title: Initial acquisition requirements for optical cavities in the space gravitational
+    wave antennae DECIGO and B-DECIGO
+  authors:
+  - Yuta Michimura
+  - Koji Nagano
+  - Kentaro Komori
+  - Kiwamu Izumi
+  - Takahiro Ito
+  - Satoshi Ikari
+  - Tomotada Akutsu
+  - Masaki Ando
+  - Isao Kawano
+  - Mitsuru Musha
+  - Shuichi Sato
+  publisher: Classical and Quantum Gravity
+  date: '2025-11-21'
+  link: https://doi.org/hcxpgb
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1093/pasj/psaf086
+  title: 'SILVIA: Ultra-precision formation flying demonstration for space-based interferometry'
+  authors:
+  - Takahiro Ito
+  - Kiwamu Izumi
+  - Isao Kawano
+  - Ikkoh Funaki
+  - Shuichi Sato
+  - Tomotada Akutsu
+  - Kentaro Komori
+  - Mitsuru Musha
+  - Yuta Michimura
+  - Satoshi Satoh
+  - Takuya Iwaki
+  - Kentaro Yokota
+  - Kenta Goto
+  - Katsumi Furukawa
+  - Taro Matsuo
+  - Toshihiro Tsuzuki
+  - Katsuhiko Yamada
+  - Takahiro Sasaki
+  - Taisei Nishishita
+  - Yuki Matsumoto
+  - Chikako Hirose
+  - Wataru Torii
+  - Satoshi Ikari
+  - Koji Nagano
+  - Masaki Ando
+  - Seiji Kawamura
+  - Hidehiro Kaneda
+  - Shinsuke Takeuchi
+  - Shinichiro Sakai
+  publisher: Publications of the Astronomical Society of Japan
+  date: '2025-08-21'
+  link: https://doi.org/hcxpgc
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.48550/arXiv.2507.12899
+  title: Space-based cm/kg-scale Laser Interferometer for Quantum Gravity
+  authors:
+  - Nobuyuki Matsumoto
+  - Katsuta Sakai
+  - Kosei Hatakeyama
+  - Kiwamu Izumi
+  - Daisuke Miki
+  - Satoshi Iso
+  - Akira Matsumura
+  - Kazuhiro Yamamoto
+  publisher: arXiv
+  date: '2025-01-01'
+  link: https://doi.org/hcxpgz
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1088/1361-6382/add3b4
+  title: Demonstration of tilt sensing using a homodyne quadrature interferometric
+    translational sensor
+  authors:
+  - Koji Nagano
+  - Karera Mori
+  - Kiwamu Izumi
+  publisher: Classical and Quantum Gravity
+  date: '2025-05-14'
+  link: https://doi.org/hcxpgd
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1103/physrevd.111.082006
+  title: Cross-correlated force measurement for thermal noise reduction in torsion
+    pendulum
+  authors:
+  - Yusuke Okuma
+  - Kiwamu Izumi
+  - Kentaro Komori
+  - Masaki Ando
+  publisher: Physical Review D
+  date: '2025-04-15'
+  link: https://doi.org/hcxpgf
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.52202/083087-0020
+  title: Automated Interferometer Establishment and Its On-Ground Validation for High-Precision
+    Two-Spacecraft Formation Flight Control
+  authors:
+  - Takuya Iwaki
+  - Kentaro Yokota
+  - Karera Mori
+  - Takeshi Yoshizawa
+  - Kiwamu Izumi
+  - Takahiro Ito
+  - Masahiro Fujiwara
+  publisher: IAF Astrodynamics Symposium
+  date: '2025-01-01'
+  link: https://doi.org/hcxpgg
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1109/tns.2024.3401047
+  title: Radiation Tolerance of Low-Noise Photoreceivers for the LISA Space Mission
+  authors:
+  - P. Colcombet
+  - N. Dinu-Jaeger
+  - C. Inguimbert
+  - T. Nuns
+  - S. Bruhier
+  - N. Christensen
+  - P. Hofverberg
+  - N. van Bakel
+  - M. van Beuzekom
+  - T. Mistry
+  - G. Visser
+  - D. Pascucci
+  - K. Izumi
+  - K. Komori
+  - G. Heinzel
+  - "G. Fern\xE1ndez Barranco"
+  - J. J. M. in t Zand
+  - P. Laubert
+  - M. Frericks
+  publisher: IEEE Transactions on Nuclear Science
+  date: '2024-08-01'
+  link: https://doi.org/hcxpgh
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1364/oe.498691
+  title: Quantum-enhanced optical phase-insensitive heterodyne detection beyond 3-dB
+    noise penalty of image band
+  authors:
+  - Keitaro Anai
+  - Yutaro Enomoto
+  - Hiroto Omura
+  - Koji Nagano
+  - Kiwamu Izumi
+  - Mamoru Endo
+  - Shuntaro Takeda
+  publisher: Optics Express
+  date: '2024-05-13'
+  link: https://doi.org/hcmqss
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1103/physrevd.109.022003
+  title: Experimental demonstration of back-linked Fabry-Perot interferometer for
+    a space gravitational wave antenna
+  authors:
+  - Ryosuke Sugimoto
+  - Yusuke Okuma
+  - Koji Nagano
+  - Kentaro Komori
+  - Kiwamu Izumi
+  publisher: Physical Review D
+  date: '2024-01-10'
+  link: https://doi.org/hcxpgj
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1103/physrevd.108.022003
+  title: Timing system of LIGO discoveries
+  authors:
+  - Andrew G. Sullivan
+  - Yasmeen Asali
+  - "Zsuzsanna M\xE1rka"
+  - Daniel Sigg
+  - Stefan Countryman
+  - Imre Bartos
+  - Keita Kawabe
+  - Marc D. Pirello
+  - Michael Thomas
+  - Thomas J. Shaffer
+  - Keith Thorne
+  - Michael Laxen
+  - Joseph Betzwieser
+  - Kiwamu Izumi
+  - Rolf Bork
+  - Alex Ivanov
+  - Dave Barker
+  - Carl Adams
+  - Filiberto Clara
+  - Maxim Factourovich
+  - "Szabolcs M\xE1rka"
+  publisher: Physical Review D
+  date: '2023-07-11'
+  link: https://doi.org/hcxpgk
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1063/5.0147888
+  title: Development of advanced photon calibrator for Kamioka gravitational wave
+    detector (KAGRA)
+  authors:
+  - Y. Inoue
+  - B. H. Hsieh
+  - K. H. Chen
+  - Y. K. Chu
+  - K. Ito
+  - C. Kozakai
+  - T. Shishido
+  - Y. Tomigami
+  - T. Akutsu
+  - S. Haino
+  - K. Izumi
+  - T. Kajita
+  - N. Kanda
+  - C. S. Lin
+  - F. K. Lin
+  - Y. Moriwaki
+  - W. Ogaki
+  - H. F. Pang
+  - T. Sawada
+  - T. Tomaru
+  - T. Suzuki
+  - S. Tsuchida
+  - T. Ushiba
+  - T. Washimi
+  - T. Yamamoto
+  - T. Yokozawa
+  publisher: Review of Scientific Instruments
+  date: '2023-07-01'
+  link: https://doi.org/hcxpgm
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1007/978-981-16-4306-4_50
+  title: Detection Landscape in the deci-Hertz Gravitational-Wave Spectrum
+  authors:
+  - Kiwamu Izumi
+  - Karan Jani
+  publisher: Handbook of Gravitational Wave Astronomy
+  date: '2022-01-01'
+  link: https://doi.org/hcxpgn
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1093/ptep/ptab067
+  title: "A back-linked Fabry\u2013P\xE9rot interferometer for space-borne gravitational\
+    \ wave observations"
+  authors:
+  - Kiwamu Izumi
+  - Masa-Katsu Fujimoto
+  publisher: Progress of Theoretical and Experimental Physics
+  date: '2021-05-21'
+  link: https://doi.org/hcxpgp
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1093/ptep/ptaa124
+  title: The current status of contribution activities in Japan for LISA
+  authors:
+  - Kiwamu Izumi
+  - Norichika Sago
+  - Tomotada Akutsu
+  - Masaki Ando
+  - Ryuichi Fujita
+  - Kenji Fukunabe
+  - Naoki Kita
+  - Masato Kobayashi
+  - Kentaro Komori
+  - Yuta Michimura
+  - Mitsuru Musha
+  - Koji Nagano
+  - Hiroyuki Nakano
+  - Hiroki Okasaka
+  - Naoki Seto
+  - Ayaka Shoda
+  - Hideyuki Tagoshi
+  - Satoru Takano
+  - Hiroki Takeda
+  - Takahiro Tanaka
+  - Kei Yamada
+  publisher: Progress of Theoretical and Experimental Physics
+  date: '2020-08-14'
+  link: https://doi.org/hcxpgq
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.48550/arXiv.2002.02703
+  title: Angular response of a triangular optical cavity analyzed by a linear approximation
+    method
+  authors:
+  - Satoshi Tanioka
+  - Gui-guo Ge
+  - Keiko Kokeyama
+  - Masayuki Nakano
+  - Junegyu Park
+  - Kiwamu Izumi
+  publisher: arXiv
+  date: '2020-01-01'
+  link: https://doi.org/hcxpg2
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1088/1361-6382/ab368c
+  title: "Systematic calibration error requirements for gravitational-wave detectors\
+    \ via the Cram\xE9r\u2013Rao bound"
+  authors:
+  - Evan D Hall
+  - Craig Cahillane
+  - Kiwamu Izumi
+  - Rory J E Smith
+  - Rana X Adhikari
+  publisher: Classical and Quantum Gravity
+  date: '2019-09-18'
+  link: https://doi.org/hcxpgr
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1088/1361-6382/aab658
+  title: Reconstructing the calibrated strain signal in the Advanced LIGO detectors
+  authors:
+  - A D Viets
+  - M Wade
+  - A L Urban
+  - S Kandhasamy
+  - J Betzwieser
+  - Duncan A Brown
+  - J Burguet-Castell
+  - C Cahillane
+  - E Goetz
+  - K Izumi
+  - S Karki
+  - J S Kissel
+  - G Mendell
+  - R L Savage
+  - X Siemens
+  - D Tuyenbayev
+  - A J Weinstein
+  publisher: Classical and Quantum Gravity
+  date: '2018-04-04'
+  link: https://doi.org/ghmjpf
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1103/physrevd.96.102001
+  title: "Calibration uncertainty for Advanced LIGO\u2019s first and second observing\
+    \ runs"
+  authors:
+  - Craig Cahillane
+  - Joe Betzwieser
+  - Duncan A. Brown
+  - Evan Goetz
+  - Evan D. Hall
+  - Kiwamu Izumi
+  - Shivaraj Kandhasamy
+  - Sudarshan Karki
+  - Jeff S. Kissel
+  - Greg Mendell
+  - Richard L. Savage
+  - Darkhan Tuyenbayev
+  - Alex Urban
+  - Aaron Viets
+  - Madeline Wade
+  - Alan J. Weinstein
+  publisher: Physical Review D
+  date: '2017-11-08'
+  link: https://doi.org/gkm92f
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1364/ao.56.005470
+  title: Guided lock of a suspended optical cavity enhanced by a higher-order extrapolation
+  authors:
+  - Kiwamu Izumi
+  - Koji Arai
+  - Daisuke Tatsumi
+  - Ryutaro Takahashi
+  - Osamu Miyakawa
+  - Masa-Katsu Fujimoto
+  publisher: Applied Optics
+  date: '2017-06-28'
+  link: https://doi.org/gkkszn
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1088/0264-9381/34/1/015001
+  title: 'Advanced LIGO: length sensing and control in a dual recycled interferometric
+    gravitational wave antenna'
+  authors:
+  - Kiwamu Izumi
+  - Daniel Sigg
+  publisher: Classical and Quantum Gravity
+  date: '2016-12-05'
+  link: https://doi.org/hcxpgs
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1063/1.4967303
+  title: The Advanced LIGO photon calibrators
+  authors:
+  - S. Karki
+  - D. Tuyenbayev
+  - S. Kandhasamy
+  - B. P. Abbott
+  - T. D. Abbott
+  - E. H. Anders
+  - J. Berliner
+  - J. Betzwieser
+  - C. Cahillane
+  - L. Canete
+  - C. Conley
+  - H. P. Daveloza
+  - N. De Lillo
+  - J. R. Gleason
+  - E. Goetz
+  - K. Izumi
+  - J. S. Kissel
+  - G. Mendell
+  - V. Quetschke
+  - M. Rodruck
+  - S. Sachdev
+  - T. Sadecki
+  - P. B. Schwinberg
+  - A. Sottile
+  - M. Wade
+  - A. J. Weinstein
+  - M. West
+  - R. L. Savage
+  publisher: Review of Scientific Instruments
+  date: '2016-11-01'
+  link: https://doi.org/hcxpgt
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1103/physrevlett.114.161102
+  title: Observation of Parametric Instability in Advanced LIGO
+  authors:
+  - Matthew Evans
+  - Slawek Gras
+  - Peter Fritschel
+  - John Miller
+  - Lisa Barsotti
+  - Denis Martynov
+  - Aidan Brooks
+  - Dennis Coyne
+  - Rich Abbott
+  - Rana X. Adhikari
+  - Koji Arai
+  - Rolf Bork
+  - Bill Kells
+  - Jameson Rollins
+  - Nicolas Smith-Lefebvre
+  - Gabriele Vajente
+  - Hiroaki Yamamoto
+  - Carl Adams
+  - Stuart Aston
+  - Joseph Betzweiser
+  - Valera Frolov
+  - Adam Mullavey
+  - Arnaud Pele
+  - Janeen Romie
+  - Michael Thomas
+  - Keith Thorne
+  - Sheila Dwyer
+  - Kiwamu Izumi
+  - Keita Kawabe
+  - Daniel Sigg
+  - Ryan Derosa
+  - Anamaria Effler
+  - Keiko Kokeyama
+  - Stefan Ballmer
+  - Thomas J. Massinger
+  - Alexa Staley
+  - Matthew Heinze
+  - Chris Mueller
+  - Hartmut Grote
+  - Robert Ward
+  - Eleanor King
+  - David Blair
+  - Li Ju
+  - Chunnong Zhao
+  publisher: Physical Review Letters
+  date: '2015-04-23'
+  link: https://doi.org/hcxpgv
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1088/0264-9381/31/24/245010
+  title: Achieving resonance in the Advanced LIGO gravitational-wave interferometer
+  authors:
+  - A Staley
+  - D Martynov
+  - R Abbott
+  - R X Adhikari
+  - K Arai
+  - S Ballmer
+  - L Barsotti
+  - A F Brooks
+  - R T DeRosa
+  - S Dwyer
+  - A Effler
+  - M Evans
+  - P Fritschel
+  - V V Frolov
+  - C Gray
+  - C J Guido
+  - R Gustafson
+  - M Heintze
+  - D Hoak
+  - K Izumi
+  - K Kawabe
+  - E J King
+  - J S Kissel
+  - K Kokeyama
+  - M Landry
+  - D E McClelland
+  - J Miller
+  - A Mullavey
+  - "B O\u02BCReilly"
+  - J G Rollins
+  - J R Sanders
+  - R M S Schofield
+  - D Sigg
+  - B J J Slagmolen
+  - N D Smith-Lefebvre
+  - G Vajente
+  - R L Ward
+  - C Wipf
+  publisher: Classical and Quantum Gravity
+  date: '2014-11-26'
+  link: https://doi.org/gs226x
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1364/ol.39.005285
+  title: Self-amplified lock of an ultra-narrow linewidth optical cavity
+  authors:
+  - Kiwamu Izumi
+  - Daniel Sigg
+  - Lisa Barsotti
+  publisher: Optics Letters
+  date: '2014-09-04'
+  link: https://doi.org/g78kvf
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1364/josaa.31.000081
+  title: Residual amplitude modulation in interferometric gravitational wave detectors
+  authors:
+  - Keiko Kokeyama
+  - Kiwamu Izumi
+  - William Z. Korth
+  - Nicolas Smith-Lefebvre
+  - Koji Arai
+  - Rana X. Adhikari
+  publisher: Journal of the Optical Society of America A
+  date: '2013-12-10'
+  link: https://doi.org/gnmxfp
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1364/josaa.29.002092
+  title: Multicolor cavity metrology
+  authors:
+  - Kiwamu Izumi
+  - Koji Arai
+  - Bryan Barr
+  - Joseph Betzwieser
+  - Aidan Brooks
+  - Katrin Dahl
+  - Suresh Doravari
+  - Jennifer C. Driggers
+  - W. Zach Korth
+  - Haixing Miao
+  - Jameson Rollins
+  - Stephen Vass
+  - David Yeaton-Massey
+  - Rana X. Adhikari
+  publisher: Journal of the Optical Society of America A
+  date: '2012-09-12'
+  link: https://doi.org/hcxpgw
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1093/ptep/ptab019
+  title: Current status of space gravitational wave antenna DECIGO and B-DECIGO
+  authors:
+  - Seiji Kawamura
+  - Masaki Ando
+  - Naoki Seto
+  - Shuichi Sato
+  - Mitsuru Musha
+  - Isao Kawano
+  - "Jun\u2019ichi Yokoyama"
+  - Takahiro Tanaka
+  - Kunihito Ioka
+  - Tomotada Akutsu
+  - Takeshi Takashima
+  - Kazuhiro Agatsuma
+  - Akito Araya
+  - Naoki Aritomi
+  - Hideki Asada
+  - Takeshi Chiba
+  - Satoshi Eguchi
+  - Motohiro Enoki
+  - Masa-Katsu Fujimoto
+  - Ryuichi Fujita
+  - Toshifumi Futamase
+  - Tomohiro Harada
+  - Kazuhiro Hayama
+  - Yoshiaki Himemoto
+  - Takashi Hiramatsu
+  - Feng-Lei Hong
+  - Mizuhiko Hosokawa
+  - Kiyotomo Ichiki
+  - Satoshi Ikari
+  - Hideki Ishihara
+  - Tomohiro Ishikawa
+  - Yousuke Itoh
+  - Takahiro Ito
+  - Shoki Iwaguchi
+  - Kiwamu Izumi
+  - Nobuyuki Kanda
+  - Shinya Kanemura
+  - Fumiko Kawazoe
+  - Shiho Kobayashi
+  - Kazunori Kohri
+  - Yasufumi Kojima
+  - Keiko Kokeyama
+  - Kei Kotake
+  - Sachiko Kuroyanagi
+  - Kei-ichi Maeda
+  - Shuhei Matsushita
+  - Yuta Michimura
+  - Taigen Morimoto
+  - Shinji Mukohyama
+  - Koji Nagano
+  - Shigeo Nagano
+  - Takeo Naito
+  - Kouji Nakamura
+  - Takashi Nakamura
+  - Hiroyuki Nakano
+  - Kenichi Nakao
+  - Shinichi Nakasuka
+  - Yoshinori Nakayama
+  - Kazuhiro Nakazawa
+  - Atsushi Nishizawa
+  - Masashi Ohkawa
+  - Kenichi Oohara
+  - Norichika Sago
+  - Motoyuki Saijo
+  - Masaaki Sakagami
+  - Shin-ichiro Sakai
+  - Takashi Sato
+  - Masaru Shibata
+  - Hisaaki Shinkai
+  - Ayaka Shoda
+  - Kentaro Somiya
+  - Hajime Sotani
+  - Ryutaro Takahashi
+  - Hirotaka Takahashi
+  - Takamori Akiteru
+  - Keisuke Taniguchi
+  - Atsushi Taruya
+  - Kimio Tsubono
+  - Shinji Tsujikawa
+  - Akitoshi Ueda
+  - Ken-ichi Ueda
+  - Izumi Watanabe
+  - Kent Yagi
+  - Rika Yamada
+  - Shuichiro Yokoyama
+  - Chul-Moon Yoo
+  - Zong-Hong Zhu
+  publisher: Progress of Theoretical and Experimental Physics
+  date: '2021-02-22'
+  link: https://doi.org/gm6pkg
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1142/s0218271818450013
+  title: Space gravitational-wave antennas DECIGO and B-DECIGO
+  authors:
+  - Seiji Kawamura
+  - Takashi Nakamura
+  - Masaki Ando
+  - Naoki Seto
+  - Tomotada Akutsu
+  - Ikkoh Funaki
+  - Kunihito Ioka
+  - Nobuyuki Kanda
+  - Isao Kawano
+  - Mitsuru Musha
+  - Kazuhiro Nakazawa
+  - Shuichi Sato
+  - Takeshi Takashima
+  - Takahiro Tanaka
+  - Kimio Tsubono
+  - Jun'ichi Yokoyama
+  - Kazuhiro Agatsuma
+  - Koh-suke Aoyanagi
+  - Koji Arai
+  - Akito Araya
+  - Naoki Aritomi
+  - Hideki Asada
+  - Yoichi Aso
+  - Dan Chen
+  - Takeshi Chiba
+  - Toshikazu Ebisuzaki
+  - Satoshi Eguchi
+  - Yumiko Ejiri
+  - Motohiro Enoki
+  - Yoshiharu Eriguchi
+  - Masa-Katsu Fujimoto
+  - Ryuichi Fujita
+  - Mitsuhiro Fukushima
+  - Toshifumi Futamase
+  - Rina Gondo
+  - Tomohiro Harada
+  - Tatsuaki Hashimoto
+  - Kazuhiro Hayama
+  - Wataru Hikida
+  - Yoshiaki Himemoto
+  - Hisashi Hirabayashi
+  - Takashi Hiramatsu
+  - Feng-Lei Hong
+  - Hideyuki Horisawa
+  - Mizuhiko Hosokawa
+  - Kiyotomo Ichiki
+  - Takeshi Ikegami
+  - Kaiki T. Inoue
+  - Hideki Ishihara
+  - Takehiko Ishikawa
+  - Hideharu Ishizaki
+  - Hiroyuki Ito
+  - Yousuke Itoh
+  - Kiwamu Izumi
+  - Shinya Kanemura
+  - Nobuki Kawashima
+  - Fumiko Kawazoe
+  - Naoko Kishimoto
+  - Kenta Kiuchi
+  - Shiho Kobayashi
+  - Kazunori Kohri
+  - Hiroyuki Koizumi
+  - Yasufumi Kojima
+  - Keiko Kokeyama
+  - Wataru Kokuyama
+  - Kei Kotake
+  - Yoshihide Kozai
+  - Hiroo Kunimori
+  - Hitoshi Kuninaka
+  - Kazuaki Kuroda
+  - Sachiko Kuroyanagi
+  - Kei-ichi Maeda
+  - Hideo Matsuhara
+  - Nobuyuki Matsumoto
+  - Yuta Michimura
+  - Osamu Miyakawa
+  - Umpei Miyamoto
+  - Shinji Miyoki
+  - Mutsuko Y. Morimoto
+  - Toshiyuki Morisawa
+  - Shigenori Moriwaki
+  - Shinji Mukohyama
+  - Shigeo Nagano
+  - Kouji Nakamura
+  - Hiroyuki Nakano
+  - Kenichi Nakao
+  - Shinichi Nakasuka
+  - Yoshinori Nakayama
+  - Erina Nishida
+  - Atsushi Nishizawa
+  - Yoshito Niwa
+  - Taiga Noumi
+  - Yoshiyuki Obuchi
+  - Naoko Ohishi
+  - Masashi Ohkawa
+  - Kenshi Okada
+  - Norio Okada
+  - Koki Okutomi
+  - Kenichi Oohara
+  - Norichika Sago
+  - Motoyuki Saijo
+  - Ryo Saito
+  - Masaaki Sakagami
+  - Shin-ichiro Sakai
+  - Shihori Sakata
+  - Misao Sasaki
+  - Takashi Sato
+  - Masaru Shibata
+  - Kazunori Shibata
+  - Ayumi Shimo-oku
+  - Hisaaki Shinkai
+  - Ayaka Shoda
+  - Kentaro Somiya
+  - Hajime Sotani
+  - Aru Suemasa
+  - Naoshi Sugiyama
+  - Yudai Suwa
+  - Rieko Suzuki
+  - Hideyuki Tagoshi
+  - Fuminobu Takahashi
+  - Kakeru Takahashi
+  - Keitaro Takahashi
+  - Ryutaro Takahashi
+  - Ryuichi Takahashi
+  - Hirotaka Takahashi
+  - Takamori Akiteru
+  - Tadashi Takano
+  - Nobuyuki Tanaka
+  - Keisuke Taniguchi
+  - Atsushi Taruya
+  - Hiroyuki Tashiro
+  - Yasuo Torii
+  - Morio Toyoshima
+  - Shinji Tsujikawa
+  - Akitoshi Ueda
+  - Ken-ichi Ueda
+  - Takafumi Ushiba
+  - Masayoshi Utashima
+  - Yaka Wakabayashi
+  - Kent Yagi
+  - Kazuhiro Yamamoto
+  - Toshitaka Yamazaki
+  - Chul-Moon Yoo
+  - Shijun Yoshida
+  - Taizoh Yoshino
+  publisher: International Journal of Modern Physics D
+  date: '2019-09-01'
+  link: https://doi.org/gtrkf3
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1088/0264-9381/28/9/094011
+  title: 'The Japanese space gravitational wave antenna: DECIGO'
+  authors:
+  - Seiji Kawamura
+  - Masaki Ando
+  - Naoki Seto
+  - Shuichi Sato
+  - Takashi Nakamura
+  - Kimio Tsubono
+  - Nobuyuki Kanda
+  - Takahiro Tanaka
+  - Jun'ichi Yokoyama
+  - Ikkoh Funaki
+  - Kenji Numata
+  - Kunihito Ioka
+  - Takeshi Takashima
+  - Kazuhiro Agatsuma
+  - Tomotada Akutsu
+  - Koh-suke Aoyanagi
+  - Koji Arai
+  - Akito Araya
+  - Hideki Asada
+  - Yoichi Aso
+  - Dan Chen
+  - Takeshi Chiba
+  - Toshikazu Ebisuzaki
+  - Yumiko Ejiri
+  - Motohiro Enoki
+  - Yoshiharu Eriguchi
+  - Masa-Katsu Fujimoto
+  - Ryuichi Fujita
+  - Mitsuhiro Fukushima
+  - Toshifumi Futamase
+  - Tomohiro Harada
+  - Tatsuaki Hashimoto
+  - Kazuhiro Hayama
+  - Wataru Hikida
+  - Yoshiaki Himemoto
+  - Hisashi Hirabayashi
+  - Takashi Hiramatsu
+  - Feng-Lei Hong
+  - Hideyuki Horisawa
+  - Mizuhiko Hosokawa
+  - Kiyotomo Ichiki
+  - Takeshi Ikegami
+  - Kaiki T Inoue
+  - Koji Ishidoshiro
+  - Hideki Ishihara
+  - Takehiko Ishikawa
+  - Hideharu Ishizaki
+  - Hiroyuki Ito
+  - Yousuke Itoh
+  - Kiwamu Izumi
+  - Isao Kawano
+  - Nobuki Kawashima
+  - Fumiko Kawazoe
+  - Naoko Kishimoto
+  - Kenta Kiuchi
+  - Shiho Kobayashi
+  - Kazunori Kohri
+  - Hiroyuki Koizumi
+  - Yasufumi Kojima
+  - Keiko Kokeyama
+  - Wataru Kokuyama
+  - Kei Kotake
+  - Yoshihide Kozai
+  - Hiroo Kunimori
+  - Hitoshi Kuninaka
+  - Kazuaki Kuroda
+  - Sachiko Kuroyanagi
+  - Kei-ichi Maeda
+  - Hideo Matsuhara
+  - Nobuyuki Matsumoto
+  - Yuta Michimura
+  - Osamu Miyakawa
+  - Umpei Miyamoto
+  - Shinji Miyoki
+  - Mutsuko Y Morimoto
+  - Toshiyuki Morisawa
+  - Shigenori Moriwaki
+  - Shinji Mukohyama
+  - Mitsuru Musha
+  - Shigeo Nagano
+  - Isao Naito
+  - Kouji Nakamura
+  - Hiroyuki Nakano
+  - Kenichi Nakao
+  - Shinichi Nakasuka
+  - Yoshinori Nakayama
+  - Kazuhiro Nakazawa
+  - Erina Nishida
+  - Kazutaka Nishiyama
+  - Atsushi Nishizawa
+  - Yoshito Niwa
+  - Taiga Noumi
+  - Yoshiyuki Obuchi
+  - Masatake Ohashi
+  - Naoko Ohishi
+  - Masashi Ohkawa
+  - Kenshi Okada
+  - Norio Okada
+  - Kenichi Oohara
+  - Norichika Sago
+  - Motoyuki Saijo
+  - Ryo Saito
+  - Masaaki Sakagami
+  - Shin-ichiro Sakai
+  - Shihori Sakata
+  - Misao Sasaki
+  - Takashi Sato
+  - Masaru Shibata
+  - Hisaaki Shinkai
+  - Ayaka Shoda
+  - Kentaro Somiya
+  - Hajime Sotani
+  - Naoshi Sugiyama
+  - Yudai Suwa
+  - Rieko Suzuki
+  - Hideyuki Tagoshi
+  - Fuminobu Takahashi
+  - Kakeru Takahashi
+  - Keitaro Takahashi
+  - Ryutaro Takahashi
+  - Ryuichi Takahashi
+  - Tadayuki Takahashi
+  - Hirotaka Takahashi
+  - Takamori Akiteru
+  - Tadashi Takano
+  - Nobuyuki Tanaka
+  - Keisuke Taniguchi
+  - Atsushi Taruya
+  - Hiroyuki Tashiro
+  - Yasuo Torii
+  - Morio Toyoshima
+  - Shinji Tsujikawa
+  - Yoshiki Tsunesada
+  - Akitoshi Ueda
+  - Ken-ichi Ueda
+  - Masayoshi Utashima
+  - Yaka Wakabayashi
+  - Kent Yagi
+  - Hiroshi Yamakawa
+  - Kazuhiro Yamamoto
+  - Toshitaka Yamazaki
+  - Chul-Moon Yoo
+  - Shijun Yoshida
+  - Taizoh Yoshino
+  - Ke-Xun Sun
+  publisher: Classical and Quantum Gravity
+  date: '2011-04-19'
+  link: https://doi.org/fhx2xf
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1088/0264-9381/27/8/084010
+  title: DECIGO and DECIGO pathfinder
+  authors:
+  - Masaki Ando
+  - Seiji Kawamura
+  - Naoki Seto
+  - Shuichi Sato
+  - Takashi Nakamura
+  - Kimio Tsubono
+  - Takeshi Takashima
+  - Ikkoh Funaki
+  - Kenji Numata
+  - Nobuyuki Kanda
+  - Takahiro Tanaka
+  - Kunihito Ioka
+  - Kazuhiro Agatsuma
+  - Koh-suke Aoyanagi
+  - Koji Arai
+  - Akito Araya
+  - Hideki Asada
+  - Yoichi Aso
+  - Takeshi Chiba
+  - Toshikazu Ebisuzaki
+  - Yumiko Ejiri
+  - Motohiro Enoki
+  - Yoshiharu Eriguchi
+  - Masa-Katsu Fujimoto
+  - Ryuichi Fujita
+  - Mitsuhiro Fukushima
+  - Toshifumi Futamase
+  - Tomohiro Harada
+  - Tatsuaki Hashimoto
+  - Kazuhiro Hayama
+  - Wataru Hikida
+  - Yoshiaki Himemoto
+  - Hisashi Hirabayashi
+  - Takashi Hiramatsu
+  - Feng-Lei Hong
+  - Hideyuki Horisawa
+  - Mizuhiko Hosokawa
+  - Kiyotomo Ichiki
+  - Takeshi Ikegami
+  - Kaiki T Inoue
+  - Koji Ishidoshiro
+  - Hideki Ishihara
+  - Takehiko Ishikawa
+  - Hideharu Ishizaki
+  - Hiroyuki Ito
+  - Yousuke Itoh
+  - Kiwamu Izumi
+  - Isao Kawano
+  - Nobuki Kawashima
+  - Fumiko Kawazoe
+  - Naoko Kishimoto
+  - Kenta Kiuchi
+  - Shiho Kobayashi
+  - Kazunori Kohri
+  - Hiroyuki Koizumi
+  - Yasufumi Kojima
+  - Keiko Kokeyama
+  - Wataru Kokuyama
+  - Kei Kotake
+  - Yoshihide Kozai
+  - Hiroo Kunimori
+  - Hitoshi Kuninaka
+  - Kazuaki Kuroda
+  - Kei-ichi Maeda
+  - Hideo Matsuhara
+  - Yasushi Mino
+  - Osamu Miyakawa
+  - Umpei Miyamoto
+  - Shinji Miyoki
+  - Mutsuko Y Morimoto
+  - Toshiyuki Morisawa
+  - Shigenori Moriwaki
+  - Shinji Mukohyama
+  - Mitsuru Musha
+  - Shigeo Nagano
+  - Isao Naito
+  - Kouji Nakamura
+  - Masahiro Nakamura
+  - Hiroyuki Nakano
+  - Kenichi Nakao
+  - Shinichi Nakasuka
+  - Yoshinori Nakayama
+  - Kazuhiro Nakazawa
+  - Erina Nishida
+  - Kazutaka Nishiyama
+  - Atsushi Nishizawa
+  - Yoshito Niwa
+  - Taiga Noumi
+  - Yoshiyuki Obuchi
+  - Masatake Ohashi
+  - Naoko Ohishi
+  - Masashi Ohkawa
+  - Kenshi Okada
+  - Norio Okada
+  - Kenichi Oohara
+  - Norichika Sago
+  - Motoyuki Saijo
+  - Ryo Saito
+  - Masaaki Sakagami
+  - Shin-ichiro Sakai
+  - Shihori Sakata
+  - Misao Sasaki
+  - Takashi Sato
+  - Masaru Shibata
+  - Hisaaki Shinkai
+  - Kentaro Somiya
+  - Hajime Sotani
+  - Naoshi Sugiyama
+  - Yudai Suwa
+  - Rieko Suzuki
+  - Hideyuki Tagoshi
+  - Fuminobu Takahashi
+  - Kakeru Takahashi
+  - Keitaro Takahashi
+  - Ryutaro Takahashi
+  - Ryuichi Takahashi
+  - Tadayuki Takahashi
+  - Hirotaka Takahashi
+  - Takamori Akiteru
+  - Tadashi Takano
+  - Keisuke Taniguchi
+  - Atsushi Taruya
+  - Hiroyuki Tashiro
+  - Yasuo Torii
+  - Morio Toyoshima
+  - Shinji Tsujikawa
+  - Yoshiki Tsunesada
+  - Akitoshi Ueda
+  - Ken-ichi Ueda
+  - Masayoshi Utashima
+  - Yaka Wakabayashi
+  - Kent Yagi
+  - Hiroshi Yamakawa
+  - Kazuhiro Yamamoto
+  - Toshitaka Yamazaki
+  - Jun'ichi Yokoyama
+  - Chul-Moon Yoo
+  - Shijun Yoshida
+  - Taizoh Yoshino
+  - Ke-Xun Sun
+  publisher: Classical and Quantum Gravity
+  date: '2010-04-06'
+  link: https://doi.org/cgfrr5
+  plugin: sources.py
+  file: sources-izumi.yaml
+- id: doi:10.1088/0264-9381/26/20/204020
+  title: Status of Japanese gravitational wave detectors
+  authors:
+  - K Arai
+  - R Takahashi
+  - D Tatsumi
+  - K Izumi
+  - Y Wakabayashi
+  - H Ishizaki
+  - M Fukushima
+  - T Yamazaki
+  - M-K Fujimoto
+  - A Takamori
+  - K Tsubono
+  - R DeSalvo
+  - A Bertolini
+  - "S M\xE1rka"
+  - V Sannibale
+  - T Uchiyama
+  - O Miyakawa
+  - S Miyoki
+  - K Agatsuma
+  - T Saito
+  - M Ohashi
+  - K Kuroda
+  - I Nakatani
+  - S Telada
+  - K Yamamoto
+  - T Tomaru
+  - T Suzuki
+  - T Haruyama
+  - N Sato
+  - A Yamamoto
+  - T Shintomi
+  publisher: Classical and Quantum Gravity
+  date: '2009-10-06'
+  link: https://doi.org/cpr2sq
+  plugin: sources.py
+  file: sources-izumi.yaml
