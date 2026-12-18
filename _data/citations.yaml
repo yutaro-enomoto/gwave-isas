@@ -6309,29 +6309,6 @@
   yutaro-enomoto: true
   plugin: orcid.py
   file: orcid.yaml
-- title: Demonstration of a loop-based single-mode versatile photonic quantum processor
-  publisher: arXiv preprint arXiv:2105.02447
-  date: '2021-07-01'
-  orcid: 0000-0001-6426-7079
-  yutaro-enomoto: true
-  plugin: orcid.py
-  file: orcid.yaml
-- title: Improving force sensitivity by amplitude measurement of light reflected from
-    a detuned optomechanical cavity
-  publisher: arXiv preprint arXiv:2105.10510
-  date: '2021-07-01'
-  orcid: 0000-0001-6426-7079
-  yutaro-enomoto: true
-  plugin: orcid.py
-  file: orcid.yaml
-- title: Search for intermediate mass black hole binaries in the third observing run
-    of Advanced LIGO and Advanced Virgo
-  publisher: arXiv preprint arXiv:2105.15120
-  date: '2021-07-01'
-  orcid: 0000-0001-6426-7079
-  yutaro-enomoto: true
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1007/s41114-020-00026-9
   title: Prospects for observing and localizing gravitational-wave transients with
     Advanced LIGO, Advanced Virgo and KAGRA
