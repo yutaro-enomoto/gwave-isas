@@ -6,13 +6,13 @@
 # ---- 2026 ----
 - id: doi:10.1103/b5p9-y6lv           # Clock-noise cancellation in heterodyne links between optical cavities ...
 - id: doi:10.1364/josaa.595912        # Range emulator: a compact paraxial optical system ...
-- id: arxiv:2611.14788                # Accurate calibration method of the BLFP interferometer using null channel
+- id: doi:10.48550/arXiv.2611.14788                # Accurate calibration method of the BLFP interferometer using null channel
 - id: doi:10.1117/12.3102686          # Telescope of lossless intersatellite laser ranging for SILVIA (SPIE)
 
 # ---- 2025 ----
 - id: doi:10.1088/1361-6382/ae1b61    # Initial acquisition requirements for optical cavities in DECIGO and B-DECIGO
 - id: doi:10.1093/pasj/psaf086        # SILVIA: Ultra-precision formation flying demonstration
-- id: arxiv:2507.12899                # Space-based cm/kg-scale Laser Interferometer for Quantum Gravity
+- id: doi:10.48550/arXiv.2507.12899                # Space-based cm/kg-scale Laser Interferometer for Quantum Gravity
 - id: doi:10.1088/1361-6382/add3b4    # Demonstration of tilt sensing using a HoQI sensor
 - id: doi:10.1103/physrevd.111.082006 # Cross-correlated force measurement for thermal noise reduction in torsion pendulum
 - id: doi:10.52202/083087-0020        # Automated Interferometer Establishment ... Two-Spacecraft Formation Flight (会議録)
@@ -34,7 +34,7 @@
 
 # ---- 2020 ----
 - id: doi:10.1093/ptep/ptaa124        # The current status of contribution activities in Japan for LISA
-- id: arxiv:2002.02703                # Angular response of a triangular optical cavity (linear approximation)
+- id: doi:10.48550/arXiv.2002.02703                # Angular response of a triangular optical cavity (linear approximation)
 
 # ---- 2019 ----
 - id: doi:10.1088/1361-6382/ab368c    # Systematic calibration error requirements via the Cramer-Rao bound
