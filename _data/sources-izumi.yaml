@@ -1,0 +1,81 @@
+# 和泉 究 (Kiwamu Izumi) の論文: コラボ論文を除いたもの
+# 出典: OpenAlex (ORCID 0000-0003-3405-8334 と同名で分かれた著者プロファイルを合算、2026-12-18時点)
+# LVK/KAGRA Collaboration 名義の論文(約140本)は除外済み
+# _data/sources-izumi.yaml として置く想定
+
+# ---- 2026 ----
+- id: doi:10.1103/b5p9-y6lv           # Clock-noise cancellation in heterodyne links between optical cavities ...
+- id: doi:10.1364/josaa.595912        # Range emulator: a compact paraxial optical system ...
+- id: arxiv:2611.14788                # Accurate calibration method of the BLFP interferometer using null channel
+- id: doi:10.1117/12.3102686          # Telescope of lossless intersatellite laser ranging for SILVIA (SPIE)
+
+# ---- 2025 ----
+- id: doi:10.1088/1361-6382/ae1b61    # Initial acquisition requirements for optical cavities in DECIGO and B-DECIGO
+- id: doi:10.1093/pasj/psaf086        # SILVIA: Ultra-precision formation flying demonstration
+- id: arxiv:2507.12899                # Space-based cm/kg-scale Laser Interferometer for Quantum Gravity
+- id: doi:10.1088/1361-6382/add3b4    # Demonstration of tilt sensing using a HoQI sensor
+- id: doi:10.1103/physrevd.111.082006 # Cross-correlated force measurement for thermal noise reduction in torsion pendulum
+- id: doi:10.52202/083087-0020        # Automated Interferometer Establishment ... Two-Spacecraft Formation Flight (会議録)
+
+# ---- 2024 ----
+- id: doi:10.1109/tns.2024.3401047    # Radiation Tolerance of Low-Noise Photoreceivers for LISA
+- id: doi:10.1364/oe.498691           # Quantum-enhanced optical phase-insensitive heterodyne detection (既にサイトにあり、自動で統合される)
+- id: doi:10.1103/physrevd.109.022003 # Experimental demonstration of back-linked Fabry-Perot interferometer
+# - id: doi:10.1364/cleo_at.2024.ath1g.3  # CLEO 2024 会議版(上の OE 論文と同内容。載せるなら外す)
+
+# ---- 2023 ----
+- id: doi:10.1103/physrevd.108.022003 # Timing system of LIGO discoveries
+- id: doi:10.1063/5.0147888           # Development of advanced photon calibrator for KAGRA
+
+# ---- 2021 ----
+- id: doi:10.1007/978-981-16-4306-4_50 # Detection Landscape in the deci-Hertz GW Spectrum
+- id: doi:10.1093/ptep/ptab067        # A back-linked Fabry-Perot interferometer for space-borne GW observations
+- id: doi:10.1088/1361-6382/abe9f3    # Cryogenic suspension design for a km-scale GW detector (既にサイトにあり)
+
+# ---- 2020 ----
+- id: doi:10.1093/ptep/ptaa124        # The current status of contribution activities in Japan for LISA
+- id: arxiv:2002.02703                # Angular response of a triangular optical cavity (linear approximation)
+
+# ---- 2019 ----
+- id: doi:10.1088/1361-6382/ab368c    # Systematic calibration error requirements via the Cramer-Rao bound
+
+# ---- 2018 ----
+- id: doi:10.1088/1361-6382/aab658    # Reconstructing the calibrated strain signal in the Advanced LIGO detectors
+
+# ---- 2017 ----
+- id: doi:10.1103/physrevd.96.102001  # Calibration uncertainty for Advanced LIGO's O1 and O2
+- id: doi:10.1364/ao.56.005470        # Guided lock of a suspended optical cavity enhanced by higher-order extrapolation
+- id: doi:10.1088/0264-9381/34/1/015001 # Advanced LIGO: length sensing and control in a dual recycled interferometer
+
+# ---- 2016 ----
+- id: doi:10.1063/1.4967303           # The Advanced LIGO photon calibrators
+
+# ---- 2015 ----
+- id: doi:10.1103/physrevlett.114.161102 # Observation of Parametric Instability in Advanced LIGO
+
+# ---- 2014 ----
+- id: doi:10.1088/0264-9381/31/24/245010 # Achieving resonance in the Advanced LIGO interferometer
+- id: doi:10.1364/ol.39.005285        # Self-amplified lock of an ultra-narrow linewidth optical cavity
+- id: doi:10.1364/josaa.31.000081     # Residual amplitude modulation in interferometric GW detectors
+
+# ---- 2012 ----
+- id: doi:10.1364/josaa.29.002092     # Multicolor cavity metrology
+
+# ---- DECIGO ----
+- id: doi:10.1093/ptep/ptab019          # Current status of space GW antenna DECIGO and B-DECIGO (2021)
+- id: doi:10.1142/s0218271818450013     # Space gravitational-wave antennas DECIGO and B-DECIGO (2019)
+- id: doi:10.1088/0264-9381/28/9/094011 # The Japanese space gravitational wave antenna: DECIGO (2011)
+- id: doi:10.1088/0264-9381/27/8/084010 # DECIGO and DECIGO pathfinder (2010)
+
+# ---- 2009 ----
+- id: doi:10.1088/0264-9381/26/20/204020 # Status of Japanese gravitational wave detectors
+
+# ==== 要判断: 装置チーム・ワーキンググループ単位の大人数論文(Collaboration名義ではない) ====
+# 載せるならコメントを外す
+# - id: doi:10.1103/physrevd.99.042001    # Improving astrophysical parameter estimation via offline noise subtraction (2019)
+# - id: doi:10.1103/physrevd.97.082002    # Identification and mitigation of narrow spectral artifacts (2018)
+# - id: doi:10.1063/1.5000264             # Effects of transients in LIGO suspensions on searches for GWs (2017)
+# - id: doi:10.1103/physreva.95.043831    # Quantum correlation measurements in interferometric GW detectors (2017)
+# - id: doi:10.1103/physrevlett.118.151102 # First Demonstration of Electrostatic Damping of Parametric Instability (2017)
+# - id: doi:10.1103/physrevd.93.112004    # Sensitivity of the Advanced LIGO detectors at the beginning of GW astronomy (2016)
+# - id: doi:10.1007/s10714-014-1749-4     # Progress and challenges in advanced ground-based GW detectors (2014)
