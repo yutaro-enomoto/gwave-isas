@@ -23,8 +23,10 @@
 - title: Thermal-Noise Free Suspension
   subtitle: 熱雑音
   group: featured
-  image: images/photo.jpg
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  image: images/two-stage-pendulum.png
+  description: >-
+    Beyond the thermal-noise limit of suspensions: we study measurement schemes that remove suspension thermal noise from precision force measurements.<br>
+    懸架の熱雑音の限界を超えて: 精密な力計測から懸架系の熱雑音を取り除く計測手法を研究しています。
   tags:
     - test-mass
     - thermal-noise
