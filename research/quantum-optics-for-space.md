@@ -32,13 +32,15 @@ To overcome these challenges and bring quantum technologies to space gravitation
 - ヘテロダイン検出にも適用できるスクイージング手法
 - 量子技術によってレーザー出力などのリソースをどこまで減らせるかを評価するトレードオフスタディ
 
+{%
+  include figure.html
+  image="images/beat-squeezing.png"
+  caption="Conceptual diagram of applying squeezed light for optical beat-note detection."
+  width="400px"
+%}
+
 ## Related publications — 関連論文
 
 {% include citation.html lookup="doi:10.1364/OE.498691" %}
 
-{%
-  include figure.html
-  image="images/beat-squeezing"
-  caption="Conceptual diagram of applying squeezed light for optical beat-note detection."
-  width="400px"
-%}
+
