@@ -35,11 +35,13 @@
 - title: Advanced Optical System
   subtitle: 先進的な光学系
   group: featured
-  image: images/photo.jpg
-  description: REやretro-reflectionを切り出すイメージ。Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  image: images/range-emulator-figure.png
+  description: >-
+    Optics that link spacecraft: we develop optical systems, such as coaxial retroreflectors and range emulators, for space interferometry and its ground testing.<br>
+    衛星をつなぐ光学系: 同軸レトロリフレクターやレンジエミュレータなど、宇宙干渉計とその地上試験のための光学系を研究しています。
   tags:
     - space-interferometry
-    - thermal-noise
+    - gaussian-optics
     - gravitational-waves
     
 - title: Quantum Optics for Space
