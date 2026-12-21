@@ -44,8 +44,10 @@
   link: research/quantum-optics-for-space
   subtitle: 量子光学
   group: featured
-  image: images/photo.jpg
-  description: 量子光学Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  image: images/beat-squeezing.png
+  description: >-
+    Bringing quantum light to space: we study how quantum resources such as squeezed light can be applied to gravitational-wave telescopes on satellites.<br>
+    量子光源を宇宙へ。スクイーズド光といった量子リソースを衛星搭載の重力波望遠鏡に適用する方法を研究しています。
   tags:
     - space-interferometry
     - quantum
