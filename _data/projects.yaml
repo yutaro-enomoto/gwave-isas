@@ -10,10 +10,13 @@
     - gravitational-waves
 
 - title: Inertial Reference Sensor
+  link: research/inertial-reference-sensor
   subtitle: 慣性基準センサー
   group: featured
   image: images/photo.jpg
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  description: >-
+    Keeping the reference of free fall: we develop electrostatic sensors and actuators for test masses, together with methods to verify their performance.<br>
+    自由落下の基準を保つ: 試験質量のための静電センサー・アクチュエータと、その性能を検証する手法を研究しています。
   tags:
     - test-mass
     - electrostatic-sensor
