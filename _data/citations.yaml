@@ -9503,22 +9503,6 @@
   link: https://doi.org/hcxpgh
   plugin: sources.py
   file: sources-izumi.yaml
-- id: doi:10.1364/oe.498691
-  title: Quantum-enhanced optical phase-insensitive heterodyne detection beyond 3-dB
-    noise penalty of image band
-  authors:
-  - Keitaro Anai
-  - Yutaro Enomoto
-  - Hiroto Omura
-  - Koji Nagano
-  - Kiwamu Izumi
-  - Mamoru Endo
-  - Shuntaro Takeda
-  publisher: Optics Express
-  date: '2024-05-13'
-  link: https://doi.org/hcmqss
-  plugin: sources.py
-  file: sources-izumi.yaml
 - id: doi:10.1103/physrevd.109.022003
   title: Experimental demonstration of back-linked Fabry-Perot interferometer for
     a space gravitational wave antenna
