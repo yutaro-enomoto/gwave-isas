@@ -16,7 +16,7 @@
   description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
   tags:
     - test-mass
-    - electostatic-sensor
+    - electrostatic-sensor
     - thermal-noise
     - gravitational-waves
 
@@ -41,6 +41,7 @@
     - gravitational-waves
     
 - title: Quantum Optics for Space
+  link: research/quantum-optics-for-space
   subtitle: 量子光学
   group: featured
   image: images/photo.jpg
