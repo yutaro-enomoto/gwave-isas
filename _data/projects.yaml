@@ -21,6 +21,7 @@
     - gravitational-waves
 
 - title: Thermal-Noise Free Suspension
+  link: research/thermal-noise
   subtitle: 熱雑音
   group: featured
   image: images/two-stage-pendulum.png
@@ -33,6 +34,7 @@
     - gravitational-waves
 
 - title: Advanced Optical System
+  link: research/advanced-optical-system
   subtitle: 先進的な光学系
   group: featured
   image: images/range-emulator-figure.png
