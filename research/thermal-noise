@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en" data-dark="false">
+  <head>
+  <!--
+  put your analytics (e.g. Google Analytics) tracking code here
+-->
+
+  <!--
+  put your search engine verification (e.g. Google Search Console) tag here
+-->
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Thermal-Noise Free Suspension | Space-Time Measurement Laboratory</title>
+
+<link rel="icon" href="/images/icon.png">
+
+<meta name="title" content="Thermal-Noise Free Suspension">
+<meta name="description" content="宇宙研時空計測研究室. Welcome to Space-Time Measurement Laboratory in ISAS!">
+
+<meta property="og:title" content="Thermal-Noise Free Suspension">
+<meta property="og:site_title" content="Space-Time Measurement Laboratory">
+<meta property="og:description" content="宇宙研時空計測研究室. Welcome to Space-Time Measurement Laboratory in ISAS!">
+<meta property="og:url" content="https://space-time.isas.jaxa.jp">
+<meta property="og:image" content="/images/share.jpg">
+<meta property="og:locale" content="en_US">
+
+<meta property="twitter:title" content="Thermal-Noise Free Suspension">
+<meta property="twitter:description" content="宇宙研時空計測研究室. Welcome to Space-Time Measurement Laboratory in ISAS!">
+<meta property="twitter:url" content="https://space-time.isas.jaxa.jp">
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:image" content="/images/share.jpg">
+
+
+  <meta property="og:type" content="website">
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "WebSite",
+    
+    "name": "Thermal-Noise Free Suspension",
+    "description": "宇宙研時空計測研究室. Welcome to Space-Time Measurement Laboratory in ISAS!",
+    "headline": "Thermal-Noise Free Suspension",
+    "publisher": {
+      "@type": "Organization",
+      "logo": { "@type": "ImageObject", "url": "/images/icon.png" }
+    },
+    "url": "https://space-time.isas.jaxa.jp"
+  }
+</script>
+
+<link rel="alternate" type="application/rss+xml" href="https://space-time.isas.jaxa.jp/feed.xml">
+
+  <!-- Google Fonts -->
+<!-- automatically get url from fonts used in theme file -->
+
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+
+<!-- Font Awesome icons (load asynchronously due to size) -->
+
+<link
+  href="https://use.fontawesome.com/releases/v6.7.0/css/all.css"
+  rel="stylesheet"
+  media="none"
+  onload="this.removeAttribute('media'); this.onload = null;"
+/>
+<noscript>
+  <link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet">
+</noscript>
+
+  <!-- third party styles -->
+<!-- https://stylishthemes.github.io/Syntax-Themes/pygments/ -->
+<link 
+  href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css"
+  rel="stylesheet"
+/>
+
+<!-- include all sass in styles folder -->
+
+
+  
+    <link
+      href="/_styles/-theme.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/alert.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/all.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/anchor.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/background.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/body.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/bold.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/button.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/card.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/checkbox.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/citation.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/code.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/cols.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/dark-toggle.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/details.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/feature.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/figure.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/float.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/font.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/footer.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/form.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/grid.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/header.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/heading.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/highlight.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/icon.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/image.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/link.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/list.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/main.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/paragraph.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/portrait.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/post-excerpt.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/post-info.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/post-nav.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/quote.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/rule.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/search-box.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/search-info.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/section.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/table.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/tags.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/textbox.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/tooltip.css"
+      rel="stylesheet"
+    />
+  
+
+  
+    <link
+      href="/_styles/util.css"
+      rel="stylesheet"
+    />
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+<!-- include all css in styles folder -->
+
+
+
+  <!-- third party scripts -->
+<script src="https://unpkg.com/@popperjs/core@2" defer></script>
+<script src="https://unpkg.com/tippy.js@6" defer></script>
+<script src="https://unpkg.com/mark.js@8" defer></script>
+
+<!-- include all js in scripts folder -->
+
+
+  <script src="/_scripts/anchors.js"></script>
+
+  <script src="/_scripts/dark-mode.js"></script>
+
+  <script src="/_scripts/fetch-tags.js"></script>
+
+  <script src="/_scripts/search.js"></script>
+
+  <script src="/_scripts/site-search.js"></script>
+
+  <script src="/_scripts/table-wrap.js"></script>
+
+  <script src="/_scripts/tooltip.js"></script>
+
+
+</head>
+
+  <body>
+    
+
+
+
+
+
+
+
+<header
+  class="background"
+  style="--image: url('/images/background_isas.jpg')"
+  
+    data-dark="true"
+  
+  
+>
+  <a href="/" class="home">
+    
+      <span class="logo">
+        
+          <img src="/images/logo.png" alt="logo">
+        
+      </span>
+    
+    
+      <span class="title-text" data-tooltip="Home">
+        
+          <span class="title">Space-Time Measurement Laboratory</span>
+        
+        
+          <span class="subtitle">宇宙研時空計測研究室</span>
+        
+      </span>
+    
+  </a>
+
+  <input class="nav-toggle" type="checkbox" aria-label="show/hide nav">
+
+  <nav>
+    
+    
+      
+        <a
+          href="/research/"
+          data-tooltip="Research"
+        >
+          Research
+        </a>
+      
+    
+      
+        <a
+          href="/publication/"
+          data-tooltip="Publication"
+        >
+          Publication
+        </a>
+      
+    
+      
+        <a
+          href="/team/"
+          data-tooltip="About our team"
+        >
+          Members
+        </a>
+      
+    
+      
+        <a
+          href="/blog/"
+          data-tooltip="Recent Activities"
+        >
+          NEWS
+        </a>
+      
+    
+      
+        <a
+          href="/contact/"
+          data-tooltip="Address and location"
+        >
+          Contact
+        </a>
+      
+    
+  </nav>
+</header>
+
+    <main>
+      <!--
+  modify main content of page:
+  - add section breaks
+  - attach section properties
+  - filter out blank sections
+-->
+
+
+
+
+
+
+  
+  
+  
+
+  <section
+    class="background"
+    data-size="page"
+    
+    
+  >
+    # Thermal-Noise Free Suspension — 熱雑音
+
+<figure class="figure">
+  <a
+    
+    class="figure-image"
+    aria-label="two stage torsion pendulum for cross-correlated force measurement"
+  >
+    <img
+      src="/images/two-stage-pendulum.png"
+      style="
+        width: 400px;
+        max-height: unset;
+      "
+      alt="two stage torsion pendulum for cross-correlated force measurement"
+      loading="lazy"
+      onerror="this.src = '/images/fallback.svg'; this.onerror = null;"
+
+    >
+  </a>
+  
+    <figcaption class="figure-caption">
+      two stage torsion pendulum for cross-correlated force measurement
+
+    </figcaption>
+  
+</figure>
+
+
+The test masses of a space gravitational-wave telescope are kept in free fall inside the spacecraft, isolated from external disturbances. To test their performance or to measure tiny forces on the ground, however, the test masses must be suspended against gravity. The torsion pendulum, with its low resonant frequency and high sensitivity to small horizontal forces, has been a central instrument for precision force measurement since the experiments of Coulomb and Cavendish.
+
+The precision of a torsion pendulum is limited by the thermal noise of its suspension wire. As the fluctuation–dissipation theorem shows, thermal torque fluctuations are unavoidable as long as the wire has dissipation. Improvements have traditionally aimed at reducing the thermal noise itself, by cooling the apparatus or by using low-loss materials, but these approaches are not always compatible with the object or environment to be measured.
+
+We take a different approach: instead of reducing thermal noise, we remove its effect through the measurement scheme. In a double torsion pendulum, the thermal torque of a suspension wire appears at the two ends of the wire with opposite signs. By synthesizing two measurement signals and taking their cross-correlation, the thermal-noise contribution averages away, leaving an estimate of the external force acting on the test mass. We have published this scheme, cross-correlated force measurement, as a theoretical proposal, and an experimental demonstration is now in progress. Beyond ground testing for space gravitational-wave telescopes, the method is expected to benefit a wide range of torsion-pendulum experiments, such as measurements of the Casimir force and tests of the equivalence principle.
+
+宇宙重力波望遠鏡の試験質量は、衛星の中で外乱から切り離された「自由落下」の状態に置かれます。一方、地上でその性能を確かめたり微小な力を測ったりするには、重力に逆らって試験質量を吊るす必要があります。なかでもねじれ振り子は、共振周波数が低く、水平方向の微小な力に高い感度を持つ装置です。クーロンやキャベンディッシュの実験以来、精密な力計測の中心的な装置として使われてきました。
+
+ねじれ振り子の測定精度は、吊り線の熱雑音によって制限されます。揺動散逸定理が示すとおり、吊り線に散逸がある限り、熱揺らぎによるトルク雑音は避けられません。これまでは、装置を冷却したり散逸の小さい材料を使ったりして、熱雑音そのものを小さくする方向で改善が図られてきました。しかし、測りたい対象や環境によっては、こうした手段がとれない場合もあります。
+
+私たちは、熱雑音を小さくするのではなく、計測の工夫によってその影響を取り除くアプローチを研究しています。二段のねじれ振り子(double torsion pendulum)では、吊り線の熱雑音によるトルクが、線の両端に逆向きに現れます。この性質を利用して2つの測定信号を合成し、その相互相関をとると、熱雑音の寄与は平均化によって消え、試験質量に働く外力だけを推定できます。この手法(cross-correlated force measurement)は理論的な提案として発表しており、現在、実証実験を進めています。宇宙重力波望遠鏡の地上試験にとどまらず、カシミール力の測定や等価原理の検証など、ねじれ振り子を使う精密計測に広く役立つことが期待されます。
+
+## Related publications — 関連論文
+
+
+
+<div class="citation-container">
+  <div class="citation">
+    
+
+    <div class="citation-text">
+      
+      
+
+      <a
+        
+          href="https://doi.org/hcxpgf"
+        
+        class="citation-title"
+      >
+        Cross-correlated force measurement for thermal noise reduction in torsion pendulum
+      </a>
+
+      <div
+        class="citation-authors"
+        
+        tabindex="0"
+      >
+        Yusuke Okuma, Kiwamu Izumi, Kentaro Komori, Masaki Ando
+
+      </div>
+
+      <div class="citation-details">
+        <span class="citation-publisher">Physical Review D</span>
+        &nbsp;·&nbsp;
+        <span class="citation-date">15 Apr 2025</span>
+        &nbsp;·&nbsp;
+        <span class="citation-id">doi:10.1103/physrevd.111.082006</span>
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+  </section>
+
+
+    </main>
+    
+
+
+<footer
+  class="background"
+  style="--image: url('/images/background_isas.jpg')"
+  
+    data-dark="true"
+  
+  data-size="wide"
+>
+  <!--
+    <div>
+      Extra details like contact info or address
+    </div>
+  -->
+
+  <div>
+    
+      
+      
+      
+
+
+
+  <div class="button-wrapper">
+    <a
+      class="button"
+      href="mailto:izumi.kiwamu@jaxa.jp"
+      
+        data-tooltip="Email"
+      
+      data-style="bare"
+      
+      aria-label="Email"
+    >
+      <i class="icon fa-solid fa-envelope"></i>
+      
+    </a>
+  </div>
+
+
+    
+  </div>
+
+  <div>
+    &copy; 2026
+    Space-Time Measurement Laboratory
+    &nbsp; | &nbsp; Built with
+    <a href="https://github.com/greenelab/lab-website-template">
+      Lab Website Template
+    </a>
+  </div>
+
+  <input
+    type="checkbox"
+    class="dark-toggle"
+    data-tooltip="Dark mode"
+    aria-label="toggle dark mode"
+    oninput="onDarkToggleChange(event)"
+  >
+</footer>
+
+  </body>
+</html>
