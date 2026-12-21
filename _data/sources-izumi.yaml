@@ -19,7 +19,7 @@
 
 # ---- 2024 ----
 - id: doi:10.1109/tns.2024.3401047    # Radiation Tolerance of Low-Noise Photoreceivers for LISA
-- id: doi:10.1364/oe.498691           # Quantum-enhanced optical phase-insensitive heterodyne detection (既にサイトにあり、自動で統合される)
+# - id: doi:10.1364/oe.498691           # Quantum-enhanced optical phase-insensitive heterodyne detection (既にサイトにあり、自動で統合される)
 - id: doi:10.1103/physrevd.109.022003 # Experimental demonstration of back-linked Fabry-Perot interferometer
 # - id: doi:10.1364/cleo_at.2024.ath1g.3  # CLEO 2024 会議版(上の OE 論文と同内容。載せるなら外す)
 
