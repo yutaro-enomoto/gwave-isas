@@ -16,7 +16,7 @@ To overcome these challenges and bring quantum technologies to space gravitation
 
 - development of a 515 nm squeezed-light source
 - squeezing techniques applicable to heterodyne detection
-- trade-off studies on how much quantum technologies can reduce required resources such as laser power
+- trade-off studies on how much quantum technologies can reduce required resources such as laser power and mirror mass
 
 重力波望遠鏡は、鏡の位置のわずかな変化をレーザー光で読み取る装置です。その感度は最終的に、光の量子性に由来する量子雑音で制限されます。量子雑音には2つの成分があります。光子数の揺らぎによるショット雑音と、光が鏡を押す力の揺らぎによる輻射圧雑音です。両者のバランスで決まる限界は、標準量子限界と呼ばれます。地上の重力波検出器では、スクイーズド光を注入して量子雑音を下げる技術が、すでに実際の観測に使われています。
 
@@ -30,7 +30,7 @@ To overcome these challenges and bring quantum technologies to space gravitation
 
 - 515 nmのスクイーズド光源の開発
 - ヘテロダイン検出にも適用できるスクイージング手法
-- 量子技術によってレーザー出力などのリソースをどこまで減らせるかを評価するトレードオフスタディ
+- 量子技術によってレーザー出力や鏡の質量などのリソースをどこまで減らせるかを評価するトレードオフスタディ
 
 {%
   include figure.html
