@@ -7,7 +7,9 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-users" %}Members
 
-どこから学生が来ているかなど。
+Our students come from universities including the University of Tokyo, Hosei University, and Gakushuin University.
+
+東京大学、法政大学、学習院大学などから学生を受け入れています。
 
 {% include section.html %}
 
@@ -22,16 +24,6 @@ nav:
 
 {% include list.html data="members" component="portrait" filter="group == 'alum'" style="small" %}
 
-{% include section.html background="images/background.jpg" dark=true %}
-
-## Group Photos -- 集合写真 (Removed?)
-
-{% include section.html %}
-
-{% capture content %}
-
-{% include figure.html image="images/photo.jpg" %}
-
-{% endcapture %}
-
-{% include grid.html style="square" content=content %}
+and N+ former master's students<br>
+ほか、修士課程修了生 N名以上
+{:.center}
