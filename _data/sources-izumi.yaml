@@ -6,7 +6,9 @@
 # ---- 2026 ----
 - id: doi:10.1103/b5p9-y6lv           # Clock-noise cancellation in heterodyne links between optical cavities ...
 - id: doi:10.1364/josaa.595912        # Range emulator: a compact paraxial optical system ...
-- id: doi:10.48550/arXiv.2611.14788                # Accurate calibration method of the BLFP interferometer using null channel
+- id: doi:10.48550/arXiv.2611.14788   # Accurate calibration method of the BLFP interferometer using null channel
+  date: 2026-11-10
+  link: https://arxiv.org/abs/2611.14788
 - id: doi:10.1117/12.3102686          # Telescope of lossless intersatellite laser ranging for SILVIA (SPIE)
 
 # ---- 2025 ----
