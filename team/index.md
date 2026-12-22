@@ -24,6 +24,6 @@ Our students come from universities including the University of Tokyo, Hosei Uni
 
 {% include list.html data="members" component="portrait" filter="group == 'alum'" style="small" %}
 
-and N+ former master's students<br>
-ほか、修士課程修了生 N名以上
+and 7+ former master's students<br>
+ほか、修士課程修了生 7名以上
 {:.center}
