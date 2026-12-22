@@ -16,6 +16,8 @@ Equally important is how to verify such performance. The intrinsic noise of a se
 
 同じくらい重要なのが、その性能をどう検証するかです。センサー自身の雑音は、センサーが測っている運動と切り分けるのが困難です。地震計のために開発された3チャンネル相関法(three-channel correlation analysis)は、同じ信号を観測する3台のセンサーを比較することで、この問題を解決します。私たちはこの手法を拡張した extended multi-channel correlation を提案・実証し、慣性基準センサーの性能を地上で確かに検証する方法の確立を目指しています。
 
+{% include figure.html image="images/sorac_test.jpg" caption="Control test setup for electrostatic actuators." width="400px" %}
+
 ## References — 参考文献
 
 {% include citation.html
