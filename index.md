@@ -51,7 +51,7 @@ From laser interferometry and test-mass sensing to thermal noise and quantum opt
 
 {%
   include feature.html
-  image="images/photo.jpg"
+  image="images/members.svg"
   link="team"
   title="Members -- メンバー"
   text=text
