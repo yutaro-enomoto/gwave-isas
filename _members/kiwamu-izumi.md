@@ -1,7 +1,7 @@
 ---
 name: Kiwamu Izumi
 name_j: 和泉 究
-image: images/photo.jpg
+image: images/kiwamu-izumi2026.jpg
 description: Associate Professor
 description_j: 准教授
 role: faculty-staff
