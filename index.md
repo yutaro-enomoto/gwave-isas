@@ -1,7 +1,7 @@
 ---
 ---
 
-## Welcome to Space-Time Measurement Laboratory in ISAS!<br>宇宙研時空計測研究室へようこそ
+## Welcome to Space-Time Measurement Laboratory in ISAS!<span style="display: block; margin-top: 0.4em">宇宙研時空計測研究室へようこそ</span>
 
 Measuring space-time with light, down to the limits set by quantum and thermal fluctuations.
 
