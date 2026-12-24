@@ -10,7 +10,8 @@ aliases:
   - K Izumi
   - Kiwamu Izumi
 links:
+  orcid: 0000-0003-3405-8334
   researchmap: https://cv01.ufinity.jp/isas/cvclients/researchers/kiwamu-izumi?frame_id=260
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+I am ...
