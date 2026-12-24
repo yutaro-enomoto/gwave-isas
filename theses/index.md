@@ -18,7 +18,7 @@ table.theses .ja { color: #555; font-size: 0.95em; }
 
 {% assign this_year = site.time | date: "%Y" | plus: 0 %}
 {% assign degrees = "phd,master,bachelor" | split: "," %}
-{% assign labels = "Doctoral theses -- 博士論文,Master's theses -- 修士論文,Bachelor's theses -- 卒業論文" | split: "," %}
+{% assign labels = "Ph.D. theses -- 博士論文,Master's theses -- 修士論文,Bachelor's theses -- 卒業論文" | split: "," %}
 
 {% for d in degrees %}
 ## {{ labels[forloop.index0] }}
