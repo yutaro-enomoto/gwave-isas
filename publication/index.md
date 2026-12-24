@@ -1,7 +1,7 @@
 ---
 title: Publication
 nav:
-  order: 3
+  order: 20
   tooltip: Publication
 ---
 

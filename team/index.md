@@ -1,7 +1,7 @@
 ---
 title: Members
 nav:
-  order: 3
+  order: 40
   tooltip: About our team
 ---
 

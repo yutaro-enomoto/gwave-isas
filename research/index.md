@@ -1,7 +1,7 @@
 ---
 title: Research
 nav:
-  order: 1
+  order: 10
   tooltip: Research
 ---
 
