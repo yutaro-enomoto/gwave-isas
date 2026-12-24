@@ -49,6 +49,14 @@ jobs:
           cache: "pip"
           cache-dependency-path: "**/requirements.txt"
 
+      - name: Cache citation metadata
+        uses: actions/cache@v4
+        with:
+          path: _cite/.cache
+          key: cite-cache-${{ github.run_id }}
+          restore-keys: |
+            cite-cache-
+
       - name: Install Python packages
         run: |
           python -m pip install --upgrade --requirement ./_cite/requirements.txt
