@@ -66,7 +66,9 @@
   subtitle: SILVIA
   group: featured
   image: images/photo.jpg
-  description: Lorem ipsum _dolor sit amet_, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+  description: >-
+    Pioneering the precision interferometery in orbit: we develop a group of satellites flying in formation at a precision level of micron or better.<br>
+    軌道上における精密干渉計の先駆け。ミクロン級の精度で編隊飛行を行う衛星群を開発しています。
   tags:
     - space-interferometry
     - formation-flying
