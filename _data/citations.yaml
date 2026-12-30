@@ -1,5 +1,19 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1103/b5p9-y6lv
+  title: Clock-noise cancellation in heterodyne links between optical cavities for
+    spaceborne gravitational-wave telescopes
+  authors:
+  - Yutaro Enomoto
+  - Subaru Shibai
+  - Kiwamu Izumi
+  publisher: Physical Review Applied
+  date: '2026-12-09'
+  link: https://doi.org/hcxpfv
+  orcid: 0000-0001-6426-7079
+  yutaro-enomoto: true
+  plugin: sources.py
+  file: sources-izumi.yaml
 - id: doi:10.1103/zzkn-w86h
   title: Polarization-decomposed method for simulating inhomogeneous birefringence
     in laser-interferometric gravitational-wave detectors
@@ -9309,18 +9323,6 @@
   shoki-iwaguchi: true
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1103/b5p9-y6lv
-  title: Clock-noise cancellation in heterodyne links between optical cavities for
-    spaceborne gravitational-wave telescopes
-  authors:
-  - Yutaro Enomoto
-  - Subaru Shibai
-  - Kiwamu Izumi
-  publisher: Physical Review Applied
-  date: '2026-12-09'
-  link: https://doi.org/hcxpfv
-  plugin: sources.py
-  file: sources-izumi.yaml
 - id: doi:10.1364/josaa.595912
   title: 'Range emulator: a compact paraxial optical system to emulate long-distance
     monochromatic laser propagation'
